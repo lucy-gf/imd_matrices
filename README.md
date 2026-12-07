@@ -61,3 +61,14 @@ The following sensitivity/alternative analyses are implemented throughout the pi
 | `no_cap_100` | No cap on large group contact numbers |
 | `balance_sett_spec` | Setting-specific matrix balancing |
 | `hom_mixing` | Random mixing by IMD quintiles |
+
+---
+
+## Version history
+
+Github 
+- [Manuscript submission](https://github.com/lucy-gf/imd_matrices/commit/d59b53592a5d4b2c1170036f0e81330d60fdcfb2)
+- [Peer review edits](https://github.com/lucy-gf/imd_matrices/commit/7b784a6e0748303d2fd48a9abf7971da4280849e)
+
+Zenodo
+- [Peer review edits](10.5281/zenodo.24142171)
