@@ -449,6 +449,11 @@ ggsave(
   width = 10, height = 12
 )
 
+ggsave(
+  filename = gsub("data", "figures", gsub(".csv", "_patch.tif", .args[3])),
+  width = 10, height = 12, dpi = 600
+)
+
 ## regional age- and IMD-specific contacts
 
 ggsave(

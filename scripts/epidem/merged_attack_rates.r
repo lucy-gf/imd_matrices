@@ -325,6 +325,7 @@ regional_r0_plot + arr_plot_imd + arr_plot_imd_as +
 
 ## save
 ggsave(.args[4], dpi=600, device = "png", width = 14, height = 10)  
+ggsave(gsub('png','tif',.args[4]), dpi=600, device = "png", width = 14, height = 10)  
 
 if(reg_sens_analysis == 1){
   

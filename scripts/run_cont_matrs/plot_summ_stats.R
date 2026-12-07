@@ -206,6 +206,7 @@ if(!grepl('regional',sens_analysis)){
                     tag_prefix = '(', tag_suffix = ')')
   
   ggsave(file = .args[3], width = 18, height = 5)
+  ggsave(file = gsub('png','tif',.args[3]), width = 18, height = 5, dpi = 600)
   
   age_assort_matr
   

@@ -438,6 +438,8 @@ if(sens_analysis %notin% c('balance_sett_spec', 'regional','regional_nhs_ages'))
       strip.placement = "outside",
       text = element_text(size = 18))
   ggsave(gsub('.png','_imd_locn_prop.png',.args[3]), width = 11, height = 10)
+  ggsave(gsub('.png','_imd_locn_prop.tif',.args[3]), width = 11, height = 10,
+         dpi = 600)
   
   weighted_ranges <- fitted %>% filter(c_location!='total') %>% 
     left_join(imd_age %>% rename(p_imd_q = imd_q, p_age_group = age),
@@ -757,6 +759,8 @@ KKKKKKKKKKF
   #### SAVE PNG ####
   
   ggsave(.args[3], width = 16, height = 14)
+  ggsave(gsub('png','tif',.args[3]), width = 16, height = 14,
+         dpi = 600)
   
   #### IMD 1 x IMD 1 ####
   
